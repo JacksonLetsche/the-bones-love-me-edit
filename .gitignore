@@ -1,0 +1,10 @@
+# Render output from the sound scripts
+out*/
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
